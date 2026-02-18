@@ -18,8 +18,8 @@ flutter_swipe_switch is a fork of [flutter_swipe_button](https://pub.dev/package
 
 ```yaml
 flutter_swipe_switch:
-	git:
-		url: https://github.com/CapnOdin/flutter_swipe_switch.git
+  git:
+    url: https://github.com/CapnOdin/flutter_swipe_switch.git
 ```
 
 ### Importing package
