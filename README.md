@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-purple.svg)](https://opensource.org/licenses/MIT)
 
-Avoid accidental clicks or dialogs to prevent them using SwipeSwitch.
+Avoid accidental clicks or dialogs prevent them using SwipeSwitch.
 
 flutter_swipe_switch is a fork of [flutter_swipe_button](https://pub.dev/packages/flutter_swipe_button) changed to work like switches.
 
