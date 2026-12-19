@@ -38,6 +38,7 @@ dependencies:
   flutter_swipe_switch:
     path: "../../flutter_swipe_switch"
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
